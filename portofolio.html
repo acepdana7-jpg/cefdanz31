@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="navbar">
+            <img src="logo.png" class="logo" alt="Acep Dana logo">
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="menu-links" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="menu-links">
+                <li><a href="#top">HOME</a></li>
+                <li>
+                    <button class="nav-action" type="button" data-dialog="about-dialog">ABOUT</button>
+                    <dialog class="menu-dialog" id="about-dialog" aria-labelledby="about-title">
+                        <div class="dialog-card about-card">
+                            <form method="dialog" class="dialog-close-form">
+                                <button class="dialog-close" aria-label="Close About">&times;</button>
+                            </form>
+                            <p class="dialog-kicker">Personal profile</p>
+                            <h2 id="about-title">About me</h2>
+                            <dl class="profile-list">
+                                <div><dt>Education</dt><dd>Automotive Vocational High School (SMK Otomotif)</dd></div>
+                            </dl>
+                        </div>
+                    </dialog>
+                </li>
+                <li>
+                    <button class="nav-action" type="button" data-dialog="skills-dialog">SKILLS</button>
+                    <dialog class="menu-dialog" id="skills-dialog" aria-labelledby="skills-title">
+                        <div class="dialog-card skills-card">
+                            <form method="dialog" class="dialog-close-form">
+                                <button class="dialog-close" aria-label="Close Skills">&times;</button>
+                            </form>
+                            <p class="dialog-kicker">Production experience</p>
+                            <h2 id="skills-title">Skills</h2>
+                            <ul class="skills-list">
+                                <li><strong>Team leadership</strong><span>Guide, motivate, and coordinate production teams.</span></li>
+                                <li><strong>Production planning</strong><span>Organize schedules, staffing, materials, and equipment.</span></li>
+                                <li><strong>Quality control</strong><span>Help ensure products meet required standards.</span></li>
+                                <li><strong>Workplace safety</strong><span>Promote safe practices and follow procedures.</span></li>
+                                <li><strong>Problem-solving</strong><span>Respond to production delays and operational issues.</span></li>
+                                <li><strong>Communication</strong><span>Share clear instructions and coordinate across teams.</span></li>
+                                <li><strong>Process improvement</strong><span>Review production results and identify improvements.</span></li>
+                            </ul>
+                        </div>
+                    </dialog>
+                </li>
+                <li>
+                    <button class="nav-action" type="button" data-dialog="works-dialog">MY WORKS</button>
+                    <dialog class="menu-dialog" id="works-dialog" aria-labelledby="works-title">
+                        <div class="dialog-card works-card">
+                            <form method="dialog" class="dialog-close-form">
+                                <button class="dialog-close" aria-label="Close My Works">&times;</button>
+                            </form>
+                            <p class="dialog-kicker">My experience</p>
+                            <h2 id="works-title">Production Supervisor</h2>
+                            <p class="dialog-company">PT New Hope Indonesia</p>
+                            <p class="dialog-description">I am a Production Supervisor at PT New Hope Indonesia.</p>
+                        </div>
+                    </dialog>
+                </li>
+                <li>
+                    <button class="nav-action" type="button" data-dialog="contact-dialog">CONTACT</button>
+                    <dialog class="menu-dialog" id="contact-dialog" aria-labelledby="contact-title">
+                        <div class="dialog-card contact-card">
+                            <form method="dialog" class="dialog-close-form">
+                                <button class="dialog-close" aria-label="Close Contact">&times;</button>
+                            </form>
+                            <p class="dialog-kicker">Get in touch</p>
+                            <h2 id="contact-title">Contact</h2>
+                            <p class="dialog-description">Contact details available upon request.</p>
+                        </div>
+                    </dialog>
+                </li>
+            </ul>
+        </div>
+
+        <main class="hero" id="top">
+            <div class="info">
+                <p class="eyebrow">Portfolio · 2026</p>
+                <h2 class="intro">Hi, I'm <span>Acep Dana</span>.</h2>
+                <h1><span>W</span>EB <span>D</span>EVELOPER</h1>
+                <p class="description">
+                    Web developer from Indonesia. I create websites to help
+                    businesses grow and make a stronger impression online.
+                </p>
+            </div>
+
+            <div class="image">
+                <span class="image-placeholder" aria-hidden="true">AD</span>
+            </div>
+        </main>
+
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
