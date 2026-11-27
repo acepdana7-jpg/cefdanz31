@@ -62,4 +62,28 @@ dialogs.forEach((dialog) => {
     });
 });
 
+const focusHighlight = document.querySelector('.focus-highlight');
+const focusAreas = [
+    'Team leadership',
+    'Production planning',
+    'Quality control',
+    'Workplace safety',
+    'Problem-solving',
+    'Communication',
+    'Process improvement'
+];
+
+if (focusHighlight && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let focusIndex = 0;
+
+    window.setInterval(() => {
+        focusHighlight.classList.add('is-changing');
+        window.setTimeout(() => {
+            focusIndex = (focusIndex + 1) % focusAreas.length;
+            focusHighlight.textContent = focusAreas[focusIndex];
+            focusHighlight.classList.remove('is-changing');
+        }, 180);
+    }, 2600);
+}
+
 document.documentElement.classList.add('js-ready');
